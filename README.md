@@ -74,7 +74,7 @@ BarbearIA/
 
 1. **Clone o repositório**
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/LeudoNeto/BarbearIA.git
 cd BarbearIA
 ```
 
